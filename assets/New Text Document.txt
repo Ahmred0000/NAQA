@@ -1,0 +1,23 @@
+{
+  "name": "شركة نقاء للخدمات البيئية",
+  "short_name": "نقاء",
+  "description": "شركة نقاء للخدمات البيئية تقدم خدمات تسليك المجاري، تنظيف البيارات، تنظيف الخزانات، سحب مياه الأمطار، وسحب مياه الحفريات. خدمة 24 ساعة بأحدث المعدات وفريق عمل محترف.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b3d2e",
+  "icons": [
+    {
+      "src": "./assets/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
